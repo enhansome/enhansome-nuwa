@@ -8,7 +8,7 @@
 [![Skills](https://img.shields.io/badge/Skills-159-blue)](#目录)
 [![Categories](https://img.shields.io/badge/Categories-18-green)](#目录)
 [![Agent Skills](https://img.shields.io/badge/Agent-Skills-blueviolet)](https://agentskills.io)
-[![Nuwa](https://img.shields.io/badge/Made%20with-女娲.skill-orange)](https://github.com/alchaincyf/nuwa-skill) ⭐ 39,207 | 🐛 1 | 🌐 Python | 📅 2026-11-21
+[![Nuwa](https://img.shields.io/badge/Made%20with-女娲.skill-orange)](https://github.com/alchaincyf/nuwa-skill) ⭐ 39,259 | 🐛 1 | 🌐 Python | 📅 2026-11-21
 
 每个 Skill 都是一个可安装的思维操作系统，不是语录合集。<br>
 安装后可在支持 Agent Skills 的 AI 助手中，以该人物的视角分析问题、审视决策、提供反馈。
@@ -190,8 +190,8 @@ ruby scripts/modernize-skills.rb --write  # 应用低风险规范升级
 | [凯文·凯利](https://github.com/nuwa-skills/kevinkelly-skill) ⭐ 0 \| 🐛 0 \| 📅 2026-10-18 | 未来趋势/失控/必然         | `npx skills add nuwa-skills/kevinkelly-skill` |
 | [林纳斯·托瓦兹](https://github.com/nuwa-skills/torvalds-skill) ⭐ 0 \| 🐛 0 \| 📅 2026-10-18 | 开源/工程美学/务实         | `npx skills add nuwa-skills/torvalds-skill`   |
 | [吴军](https://github.com/nuwa-skills/wujun-skill) ⭐ 1 \| 🐛 0 \| 📅 2026-10-18         | 文明之光/信息论思维/格局/见识   | `npx skills add nuwa-skills/wujun-skill`      |
-| [乔布斯](https://github.com/alchaincyf/steve-jobs-skill) ⭐ 988 \| 🐛 0 \| 📅 2026-11-15  | 产品/设计/战略（社区）       | `npx skills add alchaincyf/steve-jobs-skill`  |
-| [马斯克](https://github.com/alchaincyf/elon-musk-skill) ⭐ 587 \| 🐛 0 \| 📅 2026-11-15   | 工程/成本/第一性原理（社区）    | `npx skills add alchaincyf/elon-musk-skill`   |
+| [乔布斯](https://github.com/alchaincyf/steve-jobs-skill) ⭐ 989 \| 🐛 0 \| 📅 2026-11-15  | 产品/设计/战略（社区）       | `npx skills add alchaincyf/steve-jobs-skill`  |
+| [马斯克](https://github.com/alchaincyf/elon-musk-skill) ⭐ 588 \| 🐛 0 \| 📅 2026-11-15   | 工程/成本/第一性原理（社区）    | `npx skills add alchaincyf/elon-musk-skill`   |
 | [山姆·奥特曼](https://github.com/nuwa-skills/altman-skill) ⭐ 0 \| 🐛 0 \| 📅 2026-10-18    | AI时代创业/指数思维/技术乐观主义 | `npx skills add nuwa-skills/altman-skill`     |
 | [里德·霍夫曼](https://github.com/nuwa-skills/hoffman-skill) ⭐ 0 \| 🐛 0 \| 📅 2026-10-18   | 闪电式扩张/人脉网络/联盟思维    | `npx skills add nuwa-skills/hoffman-skill`    |
 | [本·霍洛维茨](https://github.com/nuwa-skills/horowitz-skill) ⭐ 0 \| 🐛 0 \| 📅 2026-10-18  | 创业维艰/战时CEO/企业文化    | `npx skills add nuwa-skills/horowitz-skill`   |
@@ -227,7 +227,7 @@ ruby scripts/modernize-skills.rb --write  # 应用低风险规范升级
 | ---------------------------------------------------------------------------------- | ---------------- | ------------------------------------------- |
 | [荣格](https://github.com/nuwa-skills/jung-skill) ⭐ 1 \| 🐛 0 \| 📅 2026-10-18       | 集体无意识/原型/个体化     | `npx skills add nuwa-skills/jung-skill`     |
 | [弗兰克尔](https://github.com/nuwa-skills/frankl-skill) ⭐ 1 \| 🐛 0 \| 📅 2026-10-18   | 意义疗法/苦难/选择       | `npx skills add nuwa-skills/frankl-skill`   |
-| [阿德勒](https://github.com/nuwa-skills/adler-skill) ⭐ 2 \| 🐛 0 \| 📅 2026-10-18     | 自卑与超越/社会兴趣/勇气    | `npx skills add nuwa-skills/adler-skill`    |
+| [阿德勒](https://github.com/nuwa-skills/adler-skill) ⭐ 3 \| 🐛 0 \| 📅 2026-10-18     | 自卑与超越/社会兴趣/勇气    | `npx skills add nuwa-skills/adler-skill`    |
 | [卡尼曼](https://github.com/nuwa-skills/kahneman-skill) ⭐ 0 \| 🐛 0 \| 📅 2026-10-18  | 系统1vs2/认知偏误/前景理论 | `npx skills add nuwa-skills/kahneman-skill` |
 | [契克森米哈赖](https://github.com/nuwa-skills/mihaly-skill) ⭐ 2 \| 🐛 0 \| 📅 2026-10-18 | 心流/最优体验/内在动机     | `npx skills add nuwa-skills/mihaly-skill`   |
 
@@ -281,7 +281,7 @@ ruby scripts/modernize-skills.rb --write  # 应用低风险规范升级
 | [蒙特梭利](https://github.com/nuwa-skills/montessori-skill) ⭐ 82 \| 🐛 0 \| 📅 2026-10-18     | 儿童教育/自主学习/环境设计   | `npx skills add nuwa-skills/montessori-skill`  |
 | [杜威](https://github.com/nuwa-skills/dewey-skill) ⭐ 0 \| 🐛 0 \| 📅 2026-10-18             | 实用主义教育/做中学/民主    | `npx skills add nuwa-skills/dewey-skill`       |
 | [陶行知](https://github.com/nuwa-skills/taoxingzhi-skill) ⭐ 0 \| 🐛 0 \| 📅 2026-10-18       | 生活教育/教学做合一/乡村    | `npx skills add nuwa-skills/taoxingzhi-skill`  |
-| [张雪峰](https://github.com/alchaincyf/zhangxuefeng-skill) ⭐ 10,835 \| 🐛 0 \| 📅 2026-10-13 | 教育/职业规划/阶层流动（社区） | `npx skills add alchaincyf/zhangxuefeng-skill` |
+| [张雪峰](https://github.com/alchaincyf/zhangxuefeng-skill) ⭐ 10,838 \| 🐛 0 \| 📅 2026-10-13 | 教育/职业规划/阶层流动（社区） | `npx skills add alchaincyf/zhangxuefeng-skill` |
 
 ## 经济学家
 
@@ -339,10 +339,10 @@ npx skills add alchaincyf/nuwa-skill
 
 MIT License
 
-Made with [女娲.skill](https://github.com/alchaincyf/nuwa-skill) ⭐ 39,207 | 🐛 1 | 🌐 Python | 📅 2026-11-21
+Made with [女娲.skill](https://github.com/alchaincyf/nuwa-skill) ⭐ 39,259 | 🐛 1 | 🌐 Python | 📅 2026-11-21
 
 </div>
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
