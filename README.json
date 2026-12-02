@@ -2630,7 +2630,7 @@
             "open_issues": 0,
             "owner": "alchaincyf",
             "repo": "munger-skill",
-            "stars": 411,
+            "stars": 412,
             "topics": [
               "agent-skills",
               "charlie-munger",
@@ -2834,7 +2834,7 @@
             "open_issues": 0,
             "owner": "alchaincyf",
             "repo": "elon-musk-skill",
-            "stars": 589,
+            "stars": 588,
             "topics": [
               "agent-skills",
               "claude-code",
@@ -4344,7 +4344,7 @@
             "open_issues": 0,
             "owner": "alchaincyf",
             "repo": "zhangxuefeng-skill",
-            "stars": 10847,
+            "stars": 10853,
             "topics": [
               "agent-skills",
               "career-planning",
@@ -4968,7 +4968,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:03:58.874Z",
+    "last_updated": "2026-12-02T15:44:50.454Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of 女娲.skill — 用女娲蒸馏的人物思维框架合集 | Distilled human thinking frameworks for Agent Skills",
@@ -4980,7 +4980,7 @@
       "open_issues": 4,
       "owner": "nuwa-skills",
       "repo": "awesome-nuwa",
-      "stars": 520,
+      "stars": 523,
       "topics": [
         "agent-skills",
         "awesome-list",
